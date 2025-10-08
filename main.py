@@ -77,6 +77,9 @@ def automate_trenitalia_booking(departure_time="20:10", preferred_seat="2D", car
     # Initialize the driver
     driver = webdriver.Chrome(options=chrome_options)
     driver.execute_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
+
+    # Maximize the browser window to fit the screen
+    driver.maximize_window()
     
     try:
         # Step 1: Navigate to Trenitalia website
